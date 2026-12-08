@@ -1,0 +1,29 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/PIIPLC_HO_MISC_OMP-Pyment-Money-Receipt.pdf"
+    },
+    {
+      "source": "/((?!favicon\\.ico|robots\\.txt|PIIPLC_HO_MISC_OMP-Pyment-Money-Receipt\\.pdf).*)",
+      "destination": "/PIIPLC_HO_MISC_OMP-Pyment-Money-Receipt.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!favicon\\.ico|robots\\.txt).*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"PIIPLC_HO_MISC_OMP-Pyment Money Receipt.pdf\""
+        }
+      ]
+    }
+  ]
+}
